@@ -1,0 +1,4 @@
+MonsterRunner-Windows/** -text
+*.mp4 binary
+*.dll binary
+*.exe binary
